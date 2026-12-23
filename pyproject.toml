@@ -1,9 +1,9 @@
 [project]
 name = "transaction-fetcher"
-version = "3.0.12"
+version = "3.0.13"
 description = "A rewrite of cardInfo2 bot"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "alembic[tz]>=1.15.2",
     "cron-converter>=1.2.1",
@@ -25,7 +25,6 @@ dev = [
 ]
 
 [tool.ruff]
-target-version = "py313"
 line-length = 100
 
 [tool.ruff.lint]
